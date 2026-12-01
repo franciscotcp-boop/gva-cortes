@@ -321,6 +321,21 @@
           "observations": "276 / \u00c1mbito Cient\u00edfico / \u00c0mbit Cient\u00edfic"
         }
       ]
+    },
+    "169df629458ddeed83e24f5f56caaa74c93128843f32109363f7fbfcd83c42b1": {
+      "source_date": "2026-12-01",
+      "source_url": "https://ceice.gva.es/documents/162909733/418086107/261201_lis_sec.pdf",
+      "reviewed_by": "project_owner",
+      "assignments": [
+        {
+          "slot_id": "207425",
+          "candidate_name": "BUENO AMENGUAL, ALEJANDRA",
+          "center_code": "46012987",
+          "specialty_code": "256",
+          "post_specialty_code": "277",
+          "observations": "277 / \u00c1mbito Socioling\u00fc\u00edstico / \u00c0mbit Socioling\u00fc\u00edstic"
+        }
+      ]
     }
   }
 }
