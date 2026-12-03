@@ -336,6 +336,21 @@
           "observations": "277 / \u00c1mbito Socioling\u00fc\u00edstico / \u00c0mbit Socioling\u00fc\u00edstic"
         }
       ]
+    },
+    "967a10cf5d036d5c3ce208e09a2cb458798ed09f46bb4e0c7da0446798137a0c": {
+      "source_date": "2026-12-03",
+      "source_url": "https://ceice.gva.es/documents/162909733/418086107/261203_lis_sec_R6P00P0.pdf",
+      "reviewed_by": "project_owner",
+      "assignments": [
+        {
+          "slot_id": "852112",
+          "candidate_name": "CUTILLAS CALERO, ISABEL",
+          "center_code": "46019489",
+          "specialty_code": "256",
+          "post_specialty_code": "297",
+          "observations": "297 / FPA Comunicaci\u00f3n (Valenciano) / FPA Comunicaci\u00f3 (Valenci\u00e0)"
+        }
+      ]
     }
   }
 }
