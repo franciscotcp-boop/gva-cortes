@@ -18,6 +18,18 @@
     "lon"
   ],
   "sources": {
+    "46033152": {
+      "url": "https://clinicomalvarrosa.san.gva.es/va/unidad-pedagogica-hospitalaria",
+      "map_url": "https://opendata.vlci.valencia.es/dataset/hospitales",
+      "checked_date": "2026-12-10",
+      "location_note": "Coordenadas municipales del Hospital Clínico Universitario. La UPH está en la quinta planta del pabellón materno-infantil."
+    },
+    "46033164": {
+      "url": "https://doctorpeset.san.gva.es/es/pedagogica-hospitalaria",
+      "map_url": "https://opendata.vlci.valencia.es/dataset/hospitales",
+      "checked_date": "2026-12-10",
+      "location_note": "Coordenadas municipales del Hospital Doctor Peset. La UPH está en la planta de Pediatría."
+    },
     "03019020": {
       "url": "https://school-education.ec.europa.eu/en/connect/schools-organisations/unidad-pedagogica-hospitalaria-uph-hospital-general-y-universitario-de-alicante",
       "location_url": "https://sede.gva.es/es/detall-departament?id_dept=24256",
@@ -39,6 +51,42 @@
     }
   },
   "centers": [
+    [
+      "46033152",
+      "UPH Hospital Clínico Universitario de València",
+      "Unidad Pedagógica Hospitalaria",
+      "Unitat Pedagògica Hospitalària",
+      "Público",
+      "Av. de Blasco Ibáñez, 17",
+      "46010",
+      "961972617",
+      "46033152@edu.gva.es",
+      "https://clinicomalvarrosa.san.gva.es/es/unidad-pedagogica-hospitalaria",
+      "https://clinicomalvarrosa.san.gva.es/va/unidad-pedagogica-hospitalaria",
+      "València",
+      "València",
+      "València/Valencia",
+      39.4789872,
+      -0.361954
+    ],
+    [
+      "46033164",
+      "UPH Hospital Doctor Peset de València",
+      "Unidad Pedagógica Hospitalaria",
+      "Unitat Pedagògica Hospitalària",
+      "Público",
+      "Av. de Gaspar Aguilar, 90",
+      "46017",
+      "963189187",
+      "46033164@edu.gva.es",
+      "https://doctorpeset.san.gva.es/es/pedagogica-hospitalaria",
+      "https://doctorpeset.san.gva.es/va/pedagogica-hospitalaria",
+      "València",
+      "València",
+      "València/Valencia",
+      39.4525976,
+      -0.3937719
+    ],
     [
       "03019020",
       "UPH Hospital General de Alicante",

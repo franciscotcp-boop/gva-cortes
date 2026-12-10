@@ -40,6 +40,22 @@ def validate_rows(name: str, rows: object, fields: object) -> int:
     return len(rows)
 
 
+def validate_cut_centers(payload: dict) -> None:
+    fields = payload["center_format"]
+    code, lat, lon = (fields.index(key) for key in ("codigo", "lat", "lon"))
+    cut_code = payload["cut_format"].index("codigoCentro")
+    located = {
+        row[code] for row in payload["centers"]
+        if type(row[lat]) in (int, float) and -90 <= row[lat] <= 90
+        and type(row[lon]) in (int, float) and -180 <= row[lon] <= 180
+        and (row[lat], row[lon]) != (0, 0)
+    }
+    for period in ("inicio", "curso"):
+        missing = {row[cut_code] for row in payload["cuts"][period]["rows"]} - located
+        if missing:
+            raise ValueError(f"cortes.{period}: centros sin geolocalizar: {', '.join(sorted(map(str, missing)))}")
+
+
 def validate_repository(root: Path = ROOT) -> dict[str, int]:
     data = root / "data"
     cuts = load_json(data / "adjudicaciones.json")
@@ -83,6 +99,7 @@ def validate_repository(root: Path = ROOT) -> dict[str, int]:
         ),
     }
 
+    validate_cut_centers(cuts)
     records = accreditations["records"]
     if not isinstance(records, list) or any(not isinstance(row, dict) for row in records):
         raise ValueError("acreditaciones.records: se esperaba una lista de objetos")
