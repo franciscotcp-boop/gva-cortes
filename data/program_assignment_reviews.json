@@ -351,6 +351,21 @@
           "observations": "297 / FPA Comunicaci\u00f3n (Valenciano) / FPA Comunicaci\u00f3 (Valenci\u00e0)"
         }
       ]
+    },
+    "d30a0d4ee0bb353b2998ae28eb0ea972a7f19baf7ea4fe4eaf70cb48eff5ffac": {
+      "source_date": "2026-12-10",
+      "source_url": "https://ceice.gva.es/documents/162909733/418086107/261210_lis_sec_R6P00P0.pdf",
+      "reviewed_by": "project_owner",
+      "assignments": [
+        {
+          "slot_id": "767305",
+          "candidate_name": "FERRANDO O\u00d1ATE, MARIA DEL CARMEN",
+          "center_code": "46019477",
+          "specialty_code": "211",
+          "post_specialty_code": "294",
+          "observations": "294 / FPA Comunicaci\u00f3n (Ingl\u00e9s) / FPA Comunicaci\u00f3 (Angl\u00e9s)"
+        }
+      ]
     }
   }
 }
