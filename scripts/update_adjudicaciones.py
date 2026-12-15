@@ -228,7 +228,7 @@ class Adjudication:
     body: str
     placement_type: str
     english_requirement: bool
-    workload: int | str
+    workload: int | float | str
     itinerant: bool
     slot_id: str = ""
     observations: str = ""
@@ -937,11 +937,12 @@ def detect_english_requirement(block: list[str], body: str) -> bool:
     return bool(re.search(r"(?:^|\s)/\s*ing\b\.?", normalized))
 
 
-def detect_workload(block: list[str]) -> int | str:
+def detect_workload(block: list[str]) -> int | float | str:
     normalized = norm(" ".join(block))
-    match = re.search(r"\b(\d{1,2})\s*(?:horas?|hores?)\b", normalized)
+    match = re.search(r"\b(\d{1,2}(?:[.,]\d+)?)\s*(?:horas?|hores?)\b", normalized)
     if match:
-        return int(match.group(1))
+        hours = float(match.group(1).replace(",", "."))
+        return int(hours) if hours.is_integer() else hours
     if "jornada completa" in normalized:
         return "C"
     return "C"

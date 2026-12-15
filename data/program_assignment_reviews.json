@@ -366,6 +366,21 @@
           "observations": "294 / FPA Comunicaci\u00f3n (Ingl\u00e9s) / FPA Comunicaci\u00f3 (Angl\u00e9s)"
         }
       ]
+    },
+    "c5952c2f80808d569faa17da430d57bec343612ef9acaeb4b45f6f01d9ff9d75": {
+      "source_date": "2026-12-15",
+      "source_url": "https://ceice.gva.es/documents/162909733/418086107/261215_lis_sec_R6P00P0.pdf",
+      "reviewed_by": "project_owner",
+      "assignments": [
+        {
+          "slot_id": "856600",
+          "candidate_name": "GENIS PARRA, VERONICA",
+          "center_code": "46026160",
+          "specialty_code": "207",
+          "post_specialty_code": "276",
+          "observations": "276 / \u00c1mbito Cient\u00edfico / \u00c0mbit Cient\u00edfic"
+        }
+      ]
     }
   }
 }

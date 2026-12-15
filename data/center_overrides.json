@@ -18,6 +18,13 @@
     "lon"
   ],
   "sources": {
+    "03022165": {
+      "url": "https://ceice.gva.es/documents/162909733/418086107/261215_pue_def.pdf",
+      "location_url": "https://www.alicante.es/sites/default/files/documentos/documentos/guia-recursos-sociales-alicante-2024/guia-ssss-alicante-2024-v7-menor-pyr.pdf#page=128",
+      "map_url": "https://www.cartociudad.es/geocoder/api/geocoder/candidates?q=Hospital%20de%20Dia%20Infanto%20Juvenil%20Alicante&limit=5",
+      "checked_date": "2026-12-15",
+      "location_note": "UPH del Hospital de Día Infanto-Juvenil de Alicante. Teléfono y correo del hospital según la guía municipal. CartoCiudad: SEIG_C_1003006903."
+    },
     "46033152": {
       "url": "https://clinicomalvarrosa.san.gva.es/va/unidad-pedagogica-hospitalaria",
       "map_url": "https://opendata.vlci.valencia.es/dataset/hospitales",
@@ -51,6 +58,24 @@
     }
   },
   "centers": [
+    [
+      "03022165",
+      "UPH Hospital de Dia de Salut Mental d'Alacant",
+      "Unidad Pedagógica Hospitalaria",
+      "Unitat Pedagògica Hospitalària",
+      "Público",
+      "C/ Hogar Provincial, 12",
+      "03559",
+      "965679685",
+      "hdiasm_alicante@gva.es",
+      "",
+      "",
+      "Alacant/Alicante",
+      "L'Alacantí",
+      "Alacant/Alicante",
+      38.38559,
+      -0.45276
+    ],
     [
       "46033152",
       "UPH Hospital Clínico Universitario de València",

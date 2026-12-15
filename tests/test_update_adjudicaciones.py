@@ -67,6 +67,12 @@ class CenterOverrideTests(unittest.TestCase):
         self.assertEqual(row[8], "03019020@edu.gva.es")
         self.assertEqual(row[14:16], [38.3632, -0.4862])
 
+    def test_alicante_day_hospital_has_its_own_location(self) -> None:
+        rows = {r[0]: r for r in updater.load_center_overrides()}
+        self.assertEqual(rows["03022165"][5], "C/ Hogar Provincial, 12")
+        self.assertEqual(rows["03022165"][14:16], [38.38559, -0.45276])
+        self.assertNotEqual(rows["03022165"][14:16], rows["03019020"][14:16])
+
     def test_sant_joan_de_moro_extension_keeps_official_coordinates(self) -> None:
         row = next(row for row in updater.load_center_overrides() if row[0] == "12006895")
         self.assertEqual(row[5], "PL. JUAN RENAU, 15")
@@ -743,6 +749,19 @@ PROFESSORS D'ENSENYAMENT SECUNDARI
         self.assertEqual(row.workload, 23)
         self.assertTrue(row.itinerant)
         self.assertEqual(row.slot_id, "920377")
+
+    def test_decimal_workloads_with_and_without_english_requirement(self) -> None:
+        for label, hours in (("/ ING.11,5 horas", 11.5), ("7,67 hores", 7.67), ("11.5 horas", 11.5)):
+            with self.subTest(label=label):
+                row = updater.parse_block([
+                    "553 DOCENTE, PRUEBA",
+                    "900001 ASPE(03002743)CEIP LA SERRANICA",
+                    "128 / EDUCACIO PRIMARIA",
+                    f"{label} VACANT Adjudicat",
+                ], "maestros")
+                self.assertIsNotNone(row)
+                self.assertEqual(row.workload, hours)
+                self.assertEqual(row.english_requirement, "ING" in label)
 
     def test_maestros_keeps_assignment_specialty(self) -> None:
         block = [
